@@ -82,6 +82,10 @@ const EN_ORDER = [
   "i-or-pa",
   "sen-or-sedan",
   "swedish-compound-words",
+  "sin-or-hans",
+  "nagon-nagot-nagra",
+  "fler-or-mer",
+  "swedish-capital-letters",
 ];
 const enGuides = EN_ORDER.map((slug) => {
   const raw = readFileSync(join(root, "content/en-guides", `${slug}.html`), "utf8");
