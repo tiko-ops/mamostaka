@@ -52,6 +52,7 @@ const ORDER = [
   "i-eller-pa",
   "fler-eller-mer",
   "nagon-nagot-nagra",
+  "var-eller-varan",
   "sin-eller-hans",
   "stor-eller-liten-bokstav",
   "ihop-eller-isar",
